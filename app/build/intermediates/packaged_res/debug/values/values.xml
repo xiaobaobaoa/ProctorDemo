@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="ic_launcher_background">#121212</color>
-    <string name="accessibility_service_desc">监听窗口切换，用于演示监考系统的应用切换检测原理（仅用于学习目的）</string>
-    <string name="app_name">Proctor 演示</string>
-    <style name="Theme.ProctorDemo" parent="android:Theme.Material.Light.NoActionBar"/>
-</resources>
